@@ -19,6 +19,6 @@ def main():
 
     prep_dest(dest_path)
     copy_files(src_path, dest_path)
-    generate_pages_recursive("content", "template.html", "public", basepath)
+    generate_pages_recursive("content", "template.html", dest_path, basepath)
 
 main()
