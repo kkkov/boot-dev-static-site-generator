@@ -15,7 +15,7 @@ def main():
         basepath = sys.argv[1]
 
     src_path = "static"
-    dest_path = "public"
+    dest_path = "docs"
 
     prep_dest(dest_path)
     copy_files(src_path, dest_path)
